@@ -1,6 +1,6 @@
 Welcome to the NLP-Based-Article-Suggestion-System Wiki! 
 
-In this project, we aim to create a system that provides academic article suggestions with 3 different methods.
+In this project, I aim to create a system that provides academic article suggestions with 3 different methods.
 
 [Mockups](Mockups)
 
