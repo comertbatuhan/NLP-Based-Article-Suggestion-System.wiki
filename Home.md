@@ -4,6 +4,6 @@ In this project, I aim to create a system that provides academic article suggest
 
 [Mockups](Mockups)
 
-[Use Case Scenario](use_case_scenario)
+[Use Case Scenario](use_case_scenarios)
 
 [Use Case Diagram](use_case_diagram)
